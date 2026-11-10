@@ -1,0 +1,10 @@
+# Dataset download
+data/
+
+# weight of the model and checkpoints
+*.pt
+*.pth
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
