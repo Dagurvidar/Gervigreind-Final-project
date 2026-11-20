@@ -7,7 +7,6 @@ data/
 
 # Temporary files
 SatelliteNotebook.html
-SatelliteNotebook.pdf
 .ipynb_checkpoints/
 __pycache__/
 
